@@ -1,7 +1,7 @@
 # MIRPLib.jl
 
 [![Project Status: Active - The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
-[![Build Status](https://github.com/rafaelmatinelli/MIRPLib.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/rafaelmatinelli/MIRPLib.jl/actions/workflows/CI.yml?query=branch%3Amain)
+[![Build Status](https://github.com/rafaelmartinelli/MIRPLib.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/rafaelmartinelli/MIRPLib.jl/actions/workflows/CI.yml?query=branch%3Amain)
 [![codecov](https://codecov.io/github/rafaelmartinelli/MIRPLib.jl/graph/badge.svg?token=P01DAYRH90)](https://codecov.io/github/rafaelmartinelli/MIRPLib.jl)
 
 This package reads data files for Maritime Inventory Routing Problem (MIRP) instances from MIRPLib.
