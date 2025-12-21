@@ -1,6 +1,6 @@
 name = "MIRPLib"
 uuid = "4cf11f5c-375e-4b55-b6b7-afcf73fa2612"
-version = "1.0.0-DEV"
+version = "1.0.0"
 authors = ["Rafael Martinelli <martinelli@puc-rio.br> and contributors"]
 
 [deps]
