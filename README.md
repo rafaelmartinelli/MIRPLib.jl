@@ -2,10 +2,19 @@
 
 [![Project Status: Active - The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![Build Status](https://github.com/rafaelmatinelli/MIRPLib.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/rafaelmatinelli/MIRPLib.jl/actions/workflows/CI.yml?query=branch%3Amain)
-[![Coverage](https://codecov.io/gh/rafaelmatinelli/MIRPLib.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/rafaelmatinelli/MIRPLib.jl)
+[![codecov](https://codecov.io/github/rafaelmartinelli/MIRPLib.jl/graph/badge.svg?token=P01DAYRH90)](https://codecov.io/github/rafaelmartinelli/MIRPLib.jl)
 
-This package reads data files for Maritime Inventory Routing Problem (MIRP)
-instances from MIRPLib.
+This package reads data files for Maritime Inventory Routing Problem (MIRP) instances from MIRPLib.
+
+## Research Context
+
+This package is part of the research artifacts accompanying the paper:
+
+> Sanghikian, N., Meirelles, R., Subramanian, A., Martinelli, R.  
+> *A heuristic algorithm based on beam search and iterated local search for the maritime inventory routing problem*.  
+> **Computers & Operations Research**, 188 (2026), 107347.
+
+The package provides the data structures and instance-loading utilities used in the computational experiments on MIRPLib Group 2 instances, enabling reproducibility and further methodological extensions.
 
 ## Usage
 
@@ -104,29 +113,38 @@ using MIRPLib
 
 mirp = loadMIRP(:LR1_1_DR1_3_VC1_V7a, 60)
 println(mirp)
+```
 
+`loadMIRP` returns `nothing` if the instance is not found. The MIRPLib zip file
+is kept under `data/` and downloaded automatically if it is missing.
+
+If you wish to get a list of all instances, use `Instance` enum.
+
+```julia
 all_instances = instances(Instance)
 ```
 
-`loadMIRP` returns `nothing` if the instance is not found. The MIRPLib ZIP file
-is kept under `data/` and downloaded automatically if it is missing.
-
 ## Installation
 
-MIRPLib.jl is not yet registered. Install it directly from GitHub:
+`MIRPLib.jl` is a registered Julia Package! yay!
+
+You can install `MIRPLib.jl` through the Julia package manager.
+
+Open Julia's interactive session (REPL) and type:
 
 ```julia
-import Pkg
-Pkg.add(url = "https://github.com/rafaelmatinelli/MIRPLib.jl")
+] add MIRPLib
 ```
+
+**Do not forget** to :star:star:star: our package! :grin:
 
 ## Related links
 
-- [MIRPLib](https://mirplib.scl.gatech.edu/home)
+- [Georgia Tech's MIRPLib Page](https://mirplib.scl.gatech.edu/home)
 
 ## Citation
 
-If you use MIRPLib.jl in academic work, please cite the related paper:
+This package implements and supports the data layer used in the computational study of the paper below. If you use `MIRPLib.jl`, please cite:
 
 ```bibtex
 @article{Sanghikian2026MIRP,
@@ -145,6 +163,7 @@ The same entry is in `CITATION.bib`.
 
 ## Other packages
 
+- [InventoryRoutingProblems.jl](https://github.com/rafaelmartinelli/InventoryRoutingProblems.jl): Inventory Routing Problem (IRP) Julia package
 - [Knapsacks.jl](https://github.com/rafaelmartinelli/Knapsacks.jl): Knapsack algorithms in Julia
 - [FacilityLocationProblems.jl](https://github.com/rafaelmartinelli/FacilityLocationProblems.jl): Facility Location Problems Lib
 - [AssignmentProblems.jl](https://github.com/rafaelmartinelli/AssignmentProblems.jl): Assignment Problems Lib
